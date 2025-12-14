@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Geologica:wght@100..900&display=swap');
+
+$geologica: 'Geologica', sans-serif;
+$comfortaa: 'Comfortaa', sans-serif;
+
+body {
+  font-size: 14px;
+  font-family: $comfortaa;
+  color: var(--primary-text-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $geologica;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+h3 {
+  font-size: 28px;
+}
+
+h4 {
+  font-size: 24px;
+}
+
+h5 {
+  font-size: 18px;
+}
+
+h6 {
+  font-size: 16px;
+}
+
+p {
+  font-size: 14px;
+  font-family: $comfortaa;
+  margin: 12px 0;
+}
+
+small {
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.soc-large-text {
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+a {
+  color: var(--red-color);
+  font-weight: 600;
+  text-decoration: underline;
+
+  &:active,
+  &:focus {
+    text-decoration: none;
+  }
+}
+
+strong {
+  font-weight: 700;
+}
+
+em {
+  font-style: italic;
+}

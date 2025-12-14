@@ -1,0 +1,23 @@
+$primary-color: #1d1d1d;
+$primary-light: #f8f8f8;
+$red-color: #fb3b3b;
+$red-hover: #1a1a1a;
+$silver-color: #bfbfbf;
+$grey-color: #7c7c7c;
+
+:root {
+  --primary-color: #{$primary-color};
+  --primary-text-color: #{$primary-light};
+  --red-color: #{$red-color};
+  --red-hover-color: #{$red-hover};
+  --silver-color: #{$silver-color};
+}
+
+[data-theme='light'] {
+  --primary-color: #{$primary-light};
+  --primary-text-color: #{$primary-color};
+  --red-color: #{$red-hover};
+  --red-hover-color: #{$red-color};
+  --grey-color: #{$grey-color};
+  --silver-color: #{$red-hover};
+}

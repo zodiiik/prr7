@@ -1,0 +1,33 @@
+body {
+  background: var(--primary-color);
+  color: var(--primary-text-color);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+[data-theme='light'] {
+  background: var(--primary-color);
+  color: var(--primary-text-color);
+  padding: 1rem;
+}
+
+button {
+  background: var(--primary-text-color);
+  color: var(--red-color);
+  padding: 12px 14px;
+  border-radius: 40px;
+  margin: 40px 0;
+  border: 1px solid var(--red-color);
+
+  p {
+    margin: 0;
+  }
+
+  &:hover {
+    background: var(--red-hover-color);
+  }
+
+  &:focus {
+    background: var(--primary-color);
+  }
+}
